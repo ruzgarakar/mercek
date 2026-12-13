@@ -21,7 +21,7 @@ Mercek, **tamamen kendi bilgisayarında çalışan**, Türkçe bir araştırma v
 ## Kurulum
 
 ```bash
-git clone https://github.com/KULLANICI_ADIN/mercek.git
+git clone https://github.com/ruzgarakar/mercek.git
 cd mercek
 python3 -m venv mercek-env && source mercek-env/bin/activate
 pip install -r requirements.txt
