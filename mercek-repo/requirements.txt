@@ -1,0 +1,6 @@
+flask
+numpy
+torch
+sentence-transformers
+mlx-lm
+datasets
