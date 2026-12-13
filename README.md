@@ -20,7 +20,7 @@ Mercek, **tamamen kendi bilgisayarında çalışan**, Türkçe bir araştırma v
 
 ## Gereksinimler
 
-- Apple Silicon (M serisi) Mac. 24 GB RAM ile test edildi. Daha az bellekte Bilge-9B zorlanabilir.
+- Apple Silicon (M1/M2/M3/M4/M5) Mac modellerine uygundur. Windows, Linux ve Intel tabanlı Mac'lerde çalışmaz, çünkü model MLX ile çalışır ve MLX yalnızca Apple çipleri içindir. 24 GB RAM ile test edildi; daha az bellekte Bilge-9B zorlanabilir.
 - Python 3.9 veya üstü
 - Yaklaşık 40 GB boş disk (modeller + Vikipedi + indeks)
 - Bilge modellerini indirme ve lisansını kabul etme (aşağıda)
